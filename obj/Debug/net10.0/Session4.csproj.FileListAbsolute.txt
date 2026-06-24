@@ -1,0 +1,264 @@
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\appsettings.Development.json
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\appsettings.json
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Session4.staticwebassets.endpoints.json
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Session4.exe
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Session4.deps.json
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Session4.runtimeconfig.json
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Session4.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Session4.pdb
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Humanizer.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.Build.Locator.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\MySqlConnector.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\System.CodeDom.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.csproj.AssemblyReference.cache
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.AssemblyInfoInputs.cache
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.AssemblyInfo.cs
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.csproj.CoreCompileInputs.cache
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.MvcApplicationPartsAssemblyInfo.cs
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.MvcApplicationPartsAssemblyInfo.cache
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\scopedcss\bundle\Session4.styles.css
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\staticwebassets.build.json
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\staticwebassets.development.json
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\swae.build.ex.cache
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.csproj.Up2Date
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.dll
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\refint\Session4.dll
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.pdb
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\Session4.genruntimeconfig.cache
+D:\Training Tasks\Session 4\Session4\obj\Debug\net10.0\ref\Session4.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Training Tasks\Session 4\Session4\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\appsettings.Development.json
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\appsettings.json
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Session4.staticwebassets.endpoints.json
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Session4.exe
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Session4.deps.json
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Session4.runtimeconfig.json
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Session4.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Session4.pdb
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Humanizer.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.Build.Locator.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\MySqlConnector.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\System.CodeDom.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.csproj.AssemblyReference.cache
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.AssemblyInfoInputs.cache
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.AssemblyInfo.cs
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.csproj.CoreCompileInputs.cache
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.MvcApplicationPartsAssemblyInfo.cs
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.MvcApplicationPartsAssemblyInfo.cache
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\scopedcss\bundle\Session4.styles.css
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\staticwebassets.build.json
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\staticwebassets.development.json
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\swae.build.ex.cache
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.csproj.Up2Date
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.dll
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\refint\Session4.dll
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.pdb
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\Session4.genruntimeconfig.cache
+D:\Backup\Session 4\Session4\obj\Debug\net10.0\ref\Session4.dll
